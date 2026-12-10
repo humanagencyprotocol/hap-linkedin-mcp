@@ -36,7 +36,7 @@ Or with Suveren's gateway — add your LinkedIn credentials on the Connectors pa
 
 ## Token Refresh
 
-LinkedIn access tokens expire after 60 days. Programmatic refresh tokens are only available to approved Marketing Developer Platform partners. For personal use, re-authenticate via the HAP Gateway when the token expires.
+LinkedIn access tokens expire after 60 days. Programmatic refresh tokens are only available to approved Marketing Developer Platform partners. For personal use, re-authenticate via Suveren's gateway when the token expires.
 
 ## Disclaimer
 
